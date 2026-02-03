@@ -21,7 +21,7 @@ export default function LandingPage() {
       </div>
 
       <div className="sticky top-0 z-100">
-        <StatusBanner />
+        {/* <StatusBanner /> */}
         <Navbar />
       </div>
 
